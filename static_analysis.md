@@ -14,3 +14,4 @@
 - [Bixie](https://sri-csl.github.io/bixie/) (MIT, [Java](https://github.com/SRI-CSL/bixie)): inconsistent code detection for Java, integrates Gravy (SRI CSL)
 - [Calysto](https://www.domagoj-babic.com/index.php/ResearchProjects/Calysto) (?, ?): static checker for general purpose code, does not require users to write interface specifications and pre/post-conditions. Calysto checks pointer properties and user provided assertions. (Google)
 - [`semgrep`](https://github.com/returntocorp/semgrep) (LGPL-2.1, Python/OCaml): pattern-based static analysis, with patterns that resemble code excerpts
+- [rattle-guard](https://github.com/Krshs90/rattle-guard) (MIT, Rust): static contract and TCB auditor for Anthropic's Rattle that flags weak specs, unproved builds, and wrong answers a contract would accept
